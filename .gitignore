@@ -1,0 +1,34 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Runtime logs & local caches
+logs/
+*.log
+.cache/
+.streamlit/
+
+# Generated artifacts, archives & client test profiles
+knowledge_base.zip
+datasets/chroma_db/
+datasets/processed/
+datasets/sample_clients/
+evaluation/results/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

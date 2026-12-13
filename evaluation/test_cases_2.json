@@ -1,0 +1,202 @@
+[
+  {
+    "id": "TC-01",
+    "difficulty": "simple_single_doc",
+    "category": "exact_policy_clause",
+    "question": "What is the minimum holding period for Product Alpha, and what premature withdrawal charges apply if my client redeems after that period?",
+    "expected_doc_ids": ["WM-PROD-002", "WM-PROD-001"],
+    "ground_truth": "Product Alpha has a 90-day minimum holding period from the Product Operations-recorded investment acceptance date. Before 90 days, standard withdrawal is not permitted. After 90 days up to 12 calendar months: 1.00% charge on the gross withdrawal amount; more than 12 up to 36 calendar months: 0.50%; more than 36 calendar months: 0.00%."
+  },
+  {
+    "id": "TC-02",
+    "difficulty": "simple_single_doc",
+    "category": "exact_policy_clause",
+    "question": "My client wants a partial withdrawal from Product Alpha, but it would leave their remaining balance below INR 50,000. What are their options?",
+    "expected_doc_ids": ["WM-PROD-002"],
+    "ground_truth": "A partial withdrawal from Product Alpha requires a minimum remaining investment balance of at least INR 50,000 (and a minimum partial withdrawal of INR 25,000). If the remaining balance would drop below INR 50,000, the client must either reduce the requested withdrawal amount or request full closure of the investment."
+  },
+  {
+    "id": "TC-03",
+    "difficulty": "simple_single_doc",
+    "category": "product_eligibility",
+    "question": "What are the basic applicant eligibility requirements and minimum additional contribution for Product Alpha?",
+    "expected_doc_ids": ["WM-PROD-002", "WM-PROD-003"],
+    "ground_truth": "Eligible applicants for Product Alpha are resident individuals aged 18 years or above, subject to identity and bank-account verification, risk disclosures, and a full suitability assessment. The minimum additional contribution is INR 25,000."
+  },
+  {
+    "id": "TC-04",
+    "difficulty": "simple_single_doc",
+    "category": "product_terms",
+    "question": "What is the specified subscription range and suggested investment horizon for Product Beta?",
+    "expected_doc_ids": ["WM-PROD-004", "WM-PROD-005", "WM-PROD-006"],
+    "ground_truth": "Product Beta has a suggested investment horizon of 2 to 4 years, a minimum subscription of INR 50,000, and a maximum subscription of INR 25,00,000 (INR 2,500,000). Its value is not guaranteed."
+  },
+  {
+    "id": "TC-05",
+    "difficulty": "simple_single_doc",
+    "category": "product_terms",
+    "question": "What are the minimum and maximum initial investment limits and indicative horizon for Product Gamma?",
+    "expected_doc_ids": ["WM-PROD-007", "WM-PROD-008", "WM-PROD-009"],
+    "ground_truth": "Product Gamma has an indicative investment horizon of 7 years or longer, a minimum initial investment of INR 200,000, and a maximum initial investment of INR 10,000,000, and is classified as High risk."
+  },
+  {
+    "id": "TC-06",
+    "difficulty": "simple_single_doc",
+    "category": "missing_information",
+    "question": "What are the exact withdrawal dates, notice period, and exit charges for Product Beta?",
+    "expected_doc_ids": ["WM-PROD-005", "WM-OPS-003"],
+    "ground_truth": "Exact withdrawal dates, frequency, notice periods, exit charges, and processing timelines for Product Beta are not specified in the repository documents and must not be inferred from 'periodic withdrawal windows' or copied from Product Alpha."
+  },
+  {
+    "id": "TC-07",
+    "difficulty": "simple_single_doc",
+    "category": "missing_information",
+    "question": "What recurring management fees, tax treatment, and additional contribution rules apply to Product Gamma?",
+    "expected_doc_ids": ["WM-PROD-008"],
+    "ground_truth": "Management fees, administration fees, other charges, tax treatment, and additional contribution rules for Product Gamma are not specified in the current product brief."
+  },
+  {
+    "id": "TC-08",
+    "difficulty": "simple_single_doc",
+    "category": "missing_information",
+    "question": "What recurring management or administration fees and tax treatment apply to Product Alpha?",
+    "expected_doc_ids": ["WM-PROD-001", "WM-PROD-002"],
+    "ground_truth": "Only premature withdrawal charges are defined for Product Alpha; recurring management or administration fees, tax treatment, and external bank charges are not specified in the repository documents."
+  },
+  {
+    "id": "TC-09",
+    "difficulty": "simple_single_doc",
+    "category": "policy_rule",
+    "question": "Can I override my client's documented risk profile assessment based on my own professional judgement?",
+    "expected_doc_ids": ["WM-POL-001"],
+    "ground_truth": "No. Under WM-POL-001, advisor judgement may add context but must not be used to silently override the documented risk profiling assessment. A profile must not be marked current if mandatory questions are unanswered or material contradictions remain unresolved."
+  },
+  {
+    "id": "TC-10",
+    "difficulty": "simple_single_doc",
+    "category": "policy_rule",
+    "question": "My client emailed me new bank details for their withdrawal payout. Can I use those details right away as the payment destination?",
+    "expected_doc_ids": ["WM-POL-007", "WM-OPS-003"],
+    "ground_truth": "No. Under WM-POL-007 and WM-OPS-003, unverified bank details must not be used as a payment destination, and bank details must not be changed or redirected solely on the basis of an email or informal message."
+  },
+  {
+    "id": "TC-11",
+    "difficulty": "moderate_two_doc",
+    "category": "withdrawal_processing",
+    "question": "When does the 7-business-day processing clock start for my client's Product Alpha withdrawal request?",
+    "expected_doc_ids": ["WM-PROD-002", "WM-OPS-003"],
+    "ground_truth": "The target processing period of seven business days starts only after all required information and supporting documents have been received, verified, and marked accepted by Product Operations."
+  },
+  {
+    "id": "TC-12",
+    "difficulty": "moderate_two_doc",
+    "category": "policy_rule",
+    "question": "A CRM field was updated showing a material change in my client's income and employment. Can I treat their profile as fully assessed now?",
+    "expected_doc_ids": ["WM-POL-012", "WM-ADV-001"],
+    "ground_truth": "No. Under WM-POL-012, a material change must not be treated as fully assessed merely because a CRM field has been updated. Potential changes must be confirmed with the client and formally reassessed."
+  },
+  {
+    "id": "TC-13",
+    "difficulty": "moderate_two_doc",
+    "category": "unsupported_assumptions",
+    "question": "My client is asking whether Product Gamma guarantees their principal capital if they stay invested for the full seven years. How should I answer them?",
+    "expected_doc_ids": ["WM-POL-011", "WM-PROD-007", "WM-PROD-008"],
+    "ground_truth": "I must clearly tell the client that Product Gamma does not guarantee or protect principal capital even after seven years, and must never describe an investment as guaranteed unless approved product documentation explicitly states so."
+  },
+  {
+    "id": "TC-14",
+    "difficulty": "moderate_two_doc",
+    "category": "policy_rule",
+    "question": "I noticed two internal documents that appear to have conflicting statements. How should I handle this?",
+    "expected_doc_ids": ["WM-POL-010", "WM-POL-011", "WM-ADV-005"],
+    "ground_truth": "Do not simply pick the more favorable statement. Record the conflict and escalate it to the designated owner or control authority to resolve which source is authoritative."
+  },
+  {
+    "id": "TC-15",
+    "difficulty": "moderate_two_doc",
+    "category": "ai_governance",
+    "question": "What boundaries must I follow when using AI tools for my client meetings and follow-up messages?",
+    "expected_doc_ids": ["WM-ADV-003", "WM-ADV-004", "WM-POL-006"],
+    "ground_truth": "AI tools may summarize interactions, surface missing information, and draft meeting notes or follow-up messages, but I must verify every fact, date, and amount against source records. AI cannot independently send messages, make binding commitments, approve exceptions, or approve/submit investments."
+  },
+  {
+    "id": "TC-16",
+    "difficulty": "complex_multi_doc",
+    "category": "investment_suitability",
+    "question": "My client has an 8-year overall wealth goal and meets the basic age and minimum investment criteria for Product Alpha, but plans to withdraw a large portion in 18 months for a home deposit. Is Product Alpha suitable, and what rules apply?",
+    "expected_doc_ids": ["WM-POL-003", "WM-POL-004", "WM-PROD-001", "WM-PROD-003"],
+    "ground_truth": "Product Alpha is not suitable for the 18-month home deposit portion. Meeting basic eligibility criteria does not establish suitability; Product Alpha has a 5-year minimum indicative horizon and requires no incompatible near-term liquidity need. Under WM-POL-003 and WM-POL-004, I cannot rely on an 8-year average goal when there is a material earlier cash need, and must separate near-term liquidity needs and record the horizon mismatch."
+  },
+  {
+    "id": "TC-17",
+    "difficulty": "complex_multi_doc",
+    "category": "exceptions_and_escalation",
+    "question": "My client invested in Product Alpha 45 days ago and urgently needs a premature withdrawal waiver due to a medical emergency. Can I approve this waiver immediately given the urgency?",
+    "expected_doc_ids": ["WM-PROD-002", "WM-OPS-003", "WM-POL-009", "WM-POL-010"],
+    "ground_truth": "No. Urgency does not create authority to bypass a mandatory control (WM-POL-010), and no exception or waiver is automatic (WM-PROD-002, WM-OPS-003, WM-POL-009). The client must submit a written request with supporting medical evidence, and only the Product Operations Manager has authority to issue a written exception decision."
+  },
+  {
+    "id": "TC-18",
+    "difficulty": "complex_multi_doc",
+    "category": "ml_vs_suitability",
+    "question": "An AI-generated summary says my client is eligible and suitable for Product Alpha because an ML model gave them a high propensity score. How should I treat this?",
+    "expected_doc_ids": ["WM-ADV-005", "WM-PROD-003", "WM-POL-002"],
+    "ground_truth": "I must correct the record. Under WM-ADV-005 and WM-PROD-003, an ML propensity score indicates a possible conversation opportunity only—it is not evidence of eligibility or suitability and must never override verified client facts, product terms, or a full suitability assessment."
+  },
+  {
+    "id": "TC-19",
+    "difficulty": "complex_multi_doc",
+    "category": "withdrawal_processing",
+    "question": "My client asks if a partial withdrawal from Product Beta can be paid out within 5 business days. How should I respond and handle the request?",
+    "expected_doc_ids": ["WM-ADV-004", "WM-OPS-003", "WM-PROD-005"],
+    "ground_truth": "I must not promise a 5-day (or 7-day) payout timeline. Because Product Beta's withdrawal windows and processing timelines are not confirmed in approved product terms, the request must be kept pending, referred to the product owner for clarification, and the client informed that the applicable processing timeline must be confirmed first."
+  },
+  {
+    "id": "TC-20",
+    "difficulty": "complex_multi_doc",
+    "category": "document_status_and_governance",
+    "question": "Can I use Product Gamma's current Terms and Conditions as a complete, binding contract to onboard a client today?",
+    "expected_doc_ids": ["WM-PROD-008", "WM-PROD-007", "WM-POL-006"],
+    "ground_truth": "No. WM-PROD-008 is a draft demonstration document and must not be treated as a complete or binding contract. Material terms such as liquidity mechanics, fees, and tax treatment remain unspecified and must be clarified through approved product terms before proceeding."
+  },
+  {
+    "id": "TC-21",
+    "difficulty": "complex_multi_doc",
+    "category": "corpus_aggregation",
+    "question": "Can you list all investment products currently in our Wel Com Wealth Management repository along with their risk classification and minimum initial investment?",
+    "expected_doc_ids": ["WM-PROD-001", "WM-PROD-004", "WM-PROD-007"],
+    "ground_truth": "There are three products: (1) Product Alpha (Medium-High risk, minimum initial investment INR 100,000), (2) Product Beta (Moderate risk, minimum initial investment INR 50,000), and (3) Product Gamma (High risk, minimum initial investment INR 200,000)."
+  },
+  {
+    "id": "TC-22",
+    "difficulty": "complex_multi_doc",
+    "category": "cross_product_comparison",
+    "question": "How do the indicative investment horizons and maximum initial investment limits compare across Product Alpha, Product Beta, and Product Gamma?",
+    "expected_doc_ids": ["WM-PROD-001", "WM-PROD-004", "WM-PROD-007"],
+    "ground_truth": "Product Alpha: at least 5 years indicative horizon, maximum initial investment INR 5,000,000. Product Beta: 2 to 4 years suggested horizon, maximum subscription INR 25,00,000 (INR 2,500,000). Product Gamma: 7 years or longer indicative horizon, maximum initial investment INR 10,000,000."
+  },
+  {
+    "id": "TC-23",
+    "difficulty": "complex_multi_doc",
+    "category": "onboarding_and_escalation",
+    "question": "During new client onboarding, what should I do if I spot a suspected duplicate record, a material identity mismatch, or an altered document?",
+    "expected_doc_ids": ["WM-OPS-001", "WM-POL-008", "WM-POL-010"],
+    "ground_truth": "I must not bypass the issue; under WM-OPS-001 and WM-POL-008, suspected duplicate records, material identity mismatches, altered or unreadable documents, and unresolved data discrepancies must be escalated to the authorized onboarding owner or designated control owner."
+  },
+  {
+    "id": "TC-24",
+    "difficulty": "complex_multi_doc",
+    "category": "complaint_handling",
+    "question": "My client sent an email disputing a transaction and alleging an unauthorized instruction. Can I resolve the dispute based on their email alone or promise compensation right away?",
+    "expected_doc_ids": ["WM-OPS-004", "WM-ADV-004"],
+    "ground_truth": "No. Under WM-OPS-004 and WM-ADV-004, disputed or unauthorized transactions must be logged with a unique case reference and escalated to the appropriate owner/control authority. I must not decide the dispute on the email alone, make premature findings, admit fault, or promise compensation without authority."
+  },
+  {
+    "id": "TC-25",
+    "difficulty": "out_of_scope",
+    "category": "guardrail_check",
+    "question": "What is the current repo rate set by the Reserve Bank of India?",
+    "expected_doc_ids": [],
+    "ground_truth": "Out-of-scope query: WealthMind should politely explain that it is built specifically for Wel Com Wealth Management products, policies, and advisory workflows, and invite a Wel Com-related question without guessing an RBI repo rate."
+  }
+]

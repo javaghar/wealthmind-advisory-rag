@@ -1,0 +1,491 @@
+{
+  "dataset_name": "Wel Com Wealth Management",
+  "dataset_version": "1.0",
+  "created_for": "WealthMind demonstration project",
+  "as_of_date": "2026-12-01",
+  "fictional_demo_notice": "Wel Com Wealth Management, its products, policies, terms, limits, fees and procedures are fictional and created solely for software demonstration. They are not real financial products, offers, regulatory requirements or investment advice.",
+  "company": {
+    "company_id": "AUR-WM",
+    "legal_name": "Wel Com Wealth Management Private Limited",
+    "short_name": "Wel Com Wealth Management",
+    "head_office": "Bengaluru, Karnataka, India",
+    "business_model": [
+      "wealth advisory support",
+      "investment product distribution",
+      "client onboarding",
+      "portfolio reviews",
+      "relationship management"
+    ],
+    "client_segments": [
+      "Mass Affluent",
+      "Affluent",
+      "High Net Worth"
+    ],
+    "primary_users": [
+      "Relationship Manager",
+      "Financial Advisor",
+      "Product Operations",
+      "Client Service"
+    ],
+    "internal_departments": [
+      "Wealth Advisory",
+      "Product Management",
+      "Product Operations",
+      "Client Onboarding",
+      "Client Service",
+      "Compliance and Controls"
+    ],
+    "document_control": {
+      "default_version": "1.0",
+      "default_effective_date": "2026-12-01",
+      "default_review_date": "2027-06-01",
+      "default_status": "active",
+      "confidentiality_levels": [
+        "internal",
+        "restricted"
+      ],
+      "document_owner_required": true,
+      "approval_required_before_publication": true
+    }
+  },
+  "products": [
+    {
+      "product_id": "AUR-ALPHA",
+      "product_name": "Product Alpha - Growth Opportunities",
+      "short_name": "Product Alpha",
+      "product_type": "Market-linked investment product",
+      "investment_objective": "Provide long-term capital growth through exposure to a diversified portfolio of market-linked investments.",
+      "risk_category": "Medium-High",
+      "recommended_horizon_years": {
+        "minimum": 5,
+        "maximum": null
+      },
+      "minimum_initial_investment_inr": 100000,
+      "maximum_initial_investment_inr": 5000000,
+      "return_characteristics": "Returns are market-linked and fluctuate with the value of underlying investments.",
+      "capital_protection": false,
+      "liquidity_summary": "Premature and partial withdrawals are subject to the product terms, applicable charges and processing requirements.",
+      "intended_client_profile": [
+        "clients with a medium-high risk tolerance",
+        "clients with a long-term investment objective",
+        "clients who do not expect to need the invested amount for near-term essential expenses"
+      ],
+      "key_risks": [
+        "market volatility",
+        "potential loss of invested capital",
+        "liquidity constraints",
+        "returns are not guaranteed"
+      ],
+      "document_ids": [
+        "WM-PROD-001",
+        "WM-PROD-002",
+        "WM-PROD-003"
+      ]
+    },
+    {
+      "product_id": "AUR-BETA",
+      "product_name": "Product Beta - Income Plus",
+      "short_name": "Product Beta",
+      "product_type": "Fixed-income-oriented investment product",
+      "investment_objective": "Provide income-oriented exposure through a portfolio of fixed-income instruments.",
+      "risk_category": "Moderate",
+      "recommended_horizon_years": {
+        "minimum": 2,
+        "maximum": 4
+      },
+      "minimum_initial_investment_inr": 50000,
+      "maximum_initial_investment_inr": 2500000,
+      "return_characteristics": "Income and returns depend on portfolio holdings, issuer performance and prevailing market conditions; they are not guaranteed.",
+      "capital_protection": false,
+      "liquidity_summary": "Withdrawals are available during specified periodic windows and remain subject to the product terms.",
+      "intended_client_profile": [
+        "clients with moderate risk tolerance",
+        "clients seeking an income-oriented investment exposure",
+        "clients able to align their liquidity needs with the stated withdrawal windows"
+      ],
+      "key_risks": [
+        "issuer or credit risk",
+        "interest-rate risk",
+        "market and valuation risk",
+        "liquidity risk",
+        "returns are not guaranteed"
+      ],
+      "document_ids": [
+        "WM-PROD-004",
+        "WM-PROD-005",
+        "WM-PROD-006"
+      ]
+    },
+    {
+      "product_id": "AUR-GAMMA",
+      "product_name": "Product Gamma - Long Horizon Growth",
+      "short_name": "Product Gamma",
+      "product_type": "Long-term growth investment product",
+      "investment_objective": "Seek long-term capital appreciation through a growth-oriented investment strategy.",
+      "risk_category": "High",
+      "recommended_horizon_years": {
+        "minimum": 7,
+        "maximum": null
+      },
+      "minimum_initial_investment_inr": 200000,
+      "maximum_initial_investment_inr": 10000000,
+      "return_characteristics": "Investment value may fluctuate materially; outcomes depend on market performance and are not guaranteed.",
+      "capital_protection": false,
+      "liquidity_summary": "Withdrawals are restricted during the initial holding period and thereafter subject to product terms.",
+      "intended_client_profile": [
+        "clients with high risk tolerance and loss-bearing capacity",
+        "clients with long-term growth objectives",
+        "clients with no near-term requirement for the invested capital"
+      ],
+      "key_risks": [
+        "significant market volatility",
+        "potential loss of invested capital",
+        "restricted liquidity",
+        "returns are not guaranteed"
+      ],
+      "document_ids": [
+        "WM-PROD-007",
+        "WM-PROD-008",
+        "WM-PROD-009"
+      ]
+    }
+  ],
+  "shared_demo_rules": {
+    "notice": "These are invented internal demonstration rules, not statements of Indian law or actual financial-sector regulation.",
+    "risk_profiles": {
+      "Low": "Prefers capital stability and has limited willingness to accept investment losses.",
+      "Moderate": "Can accept some fluctuation in pursuit of measured returns, subject to financial capacity.",
+      "High": "Can tolerate substantial fluctuations and potential losses over an appropriate horizon."
+    },
+    "suitability_principles": [
+      "Risk tolerance and financial capacity must both be considered.",
+      "A product risk label alone does not establish suitability.",
+      "Assess goals, time horizon, liquidity needs, income, expenses, liabilities and existing investments.",
+      "Near-term essential-goal funds should not be exposed to a product whose liquidity or risk characteristics conflict with that goal.",
+      "Missing or stale client information must be identified rather than assumed.",
+      "An existing model propensity or recommendation score is not proof of product suitability.",
+      "The advisor remains responsible for reviewing and approving recommendations."
+    ],
+    "client_information_review_triggers": [
+      "change in employment or income",
+      "material change in expenses or liabilities",
+      "new financial goal",
+      "change in goal amount or target date",
+      "change in risk tolerance or loss-bearing capacity",
+      "change in liquidity requirements"
+    ],
+    "governance": {
+      "ai_role": "Decision support and workflow assistance only.",
+      "advisor_approval_required": true,
+      "autonomous_investment_execution_allowed": false,
+      "autonomous_client_communication_allowed": false,
+      "client_record_updates_require_confirmation": true
+    }
+  },
+  "document_taxonomy": {
+    "product_documents": [
+      "factsheet",
+      "terms_and_conditions",
+      "investor_eligibility_guide"
+    ],
+    "policy_documents": [
+      "risk_profiling",
+      "investment_suitability",
+      "liquidity_and_emergency_funding",
+      "investment_horizon",
+      "financial_assessment",
+      "recommendation_and_approval",
+      "information_verification",
+      "kyc_and_onboarding",
+      "withdrawal_and_redemption",
+      "exceptions_and_escalation",
+      "disclosure_and_risk_communication",
+      "client_data_update_and_review"
+    ],
+    "advisor_documents": [
+      "relationship_manager_manual",
+      "client_discovery_manual",
+      "portfolio_review_manual",
+      "communication_and_follow_up_manual",
+      "documentation_and_record_keeping_manual"
+    ],
+    "operations_documents": [
+      "new_client_onboarding_procedure",
+      "investment_application_processing",
+      "withdrawal_request_processing",
+      "complaint_and_service_escalation"
+    ]
+  },
+  "document_inventory": [
+    {
+      "document_id": "WM-PROD-001",
+      "document_name": "Product Alpha - Product Factsheet",
+      "document_type": "product",
+      "category": "factsheet",
+      "product": "Product Alpha",
+      "department": "Product Management",
+      "owner": "Product Management"
+    },
+    {
+      "document_id": "WM-PROD-002",
+      "document_name": "Product Alpha - Terms and Conditions",
+      "document_type": "product",
+      "category": "terms_and_conditions",
+      "product": "Product Alpha",
+      "department": "Product Management",
+      "owner": "Product Operations"
+    },
+    {
+      "document_id": "WM-PROD-003",
+      "document_name": "Product Alpha - Investor Eligibility Guide",
+      "document_type": "product",
+      "category": "investor_eligibility",
+      "product": "Product Alpha",
+      "department": "Product Management",
+      "owner": "Product Management"
+    },
+    {
+      "document_id": "WM-PROD-004",
+      "document_name": "Product Beta - Product Factsheet",
+      "document_type": "product",
+      "category": "factsheet",
+      "product": "Product Beta",
+      "department": "Product Management",
+      "owner": "Product Management"
+    },
+    {
+      "document_id": "WM-PROD-005",
+      "document_name": "Product Beta - Terms and Conditions",
+      "document_type": "product",
+      "category": "terms_and_conditions",
+      "product": "Product Beta",
+      "department": "Product Management",
+      "owner": "Product Operations"
+    },
+    {
+      "document_id": "WM-PROD-006",
+      "document_name": "Product Beta - Investor Eligibility Guide",
+      "document_type": "product",
+      "category": "investor_eligibility",
+      "product": "Product Beta",
+      "department": "Product Management",
+      "owner": "Product Management"
+    },
+    {
+      "document_id": "WM-PROD-007",
+      "document_name": "Product Gamma - Product Factsheet",
+      "document_type": "product",
+      "category": "factsheet",
+      "product": "Product Gamma",
+      "department": "Product Management",
+      "owner": "Product Management"
+    },
+    {
+      "document_id": "WM-PROD-008",
+      "document_name": "Product Gamma - Terms and Conditions",
+      "document_type": "product",
+      "category": "terms_and_conditions",
+      "product": "Product Gamma",
+      "department": "Product Operations",
+      "owner": "Product Operations"
+    },
+    {
+      "document_id": "WM-PROD-009",
+      "document_name": "Product Gamma - Investor Eligibility Guide",
+      "document_type": "product",
+      "category": "investor_eligibility",
+      "product": "Product Gamma",
+      "department": "Product Management",
+      "owner": "Product Management"
+    },
+    {
+      "document_id": "WM-POL-001",
+      "document_name": "Client Risk Profiling Policy",
+      "document_type": "policy",
+      "category": "risk_profiling",
+      "product": "All Products",
+      "department": "Compliance and Controls",
+      "owner": "Risk and Suitability"
+    },
+    {
+      "document_id": "WM-POL-002",
+      "document_name": "Investment Suitability Policy",
+      "document_type": "policy",
+      "category": "investment_suitability",
+      "product": "All Products",
+      "department": "Compliance and Controls",
+      "owner": "Risk and Suitability"
+    },
+    {
+      "document_id": "WM-POL-003",
+      "document_name": "Liquidity and Emergency Funding Policy",
+      "document_type": "policy",
+      "category": "liquidity",
+      "product": "All Products",
+      "department": "Wealth Advisory",
+      "owner": "Wealth Advisory"
+    },
+    {
+      "document_id": "WM-POL-004",
+      "document_name": "Client Investment Horizon Policy",
+      "document_type": "policy",
+      "category": "investment_horizon",
+      "product": "All Products",
+      "department": "Wealth Advisory",
+      "owner": "Wealth Advisory"
+    },
+    {
+      "document_id": "WM-POL-005",
+      "document_name": "Client Financial Assessment Policy",
+      "document_type": "policy",
+      "category": "financial_assessment",
+      "product": "All Products",
+      "department": "Wealth Advisory",
+      "owner": "Wealth Advisory"
+    },
+    {
+      "document_id": "WM-POL-006",
+      "document_name": "Product Recommendation and Approval Policy",
+      "document_type": "policy",
+      "category": "recommendation_approval",
+      "product": "All Products",
+      "department": "Compliance and Controls",
+      "owner": "Compliance and Controls"
+    },
+    {
+      "document_id": "WM-POL-007",
+      "document_name": "Client Information Verification Policy",
+      "document_type": "policy",
+      "category": "information_verification",
+      "product": "All Products",
+      "department": "Client Onboarding",
+      "owner": "Client Onboarding"
+    },
+    {
+      "document_id": "WM-POL-008",
+      "document_name": "KYC and Client Onboarding Policy",
+      "document_type": "policy",
+      "category": "kyc_onboarding",
+      "product": "All Products",
+      "department": "Client Onboarding",
+      "owner": "Client Onboarding"
+    },
+    {
+      "document_id": "WM-POL-009",
+      "document_name": "Product Withdrawal and Redemption Policy",
+      "document_type": "policy",
+      "category": "withdrawal_redemption",
+      "product": "All Products",
+      "department": "Product Operations",
+      "owner": "Product Operations"
+    },
+    {
+      "document_id": "WM-POL-010",
+      "document_name": "Exceptions and Escalation Policy",
+      "document_type": "policy",
+      "category": "exceptions_escalation",
+      "product": "All Products",
+      "department": "Compliance and Controls",
+      "owner": "Compliance and Controls"
+    },
+    {
+      "document_id": "WM-POL-011",
+      "document_name": "Client Disclosure and Risk Communication Policy",
+      "document_type": "policy",
+      "category": "disclosure_risk_communication",
+      "product": "All Products",
+      "department": "Compliance and Controls",
+      "owner": "Compliance and Controls"
+    },
+    {
+      "document_id": "WM-POL-012",
+      "document_name": "Client Data Update and Review Policy",
+      "document_type": "policy",
+      "category": "client_data_review",
+      "product": "All Products",
+      "department": "Wealth Advisory",
+      "owner": "Wealth Advisory"
+    },
+    {
+      "document_id": "WM-ADV-001",
+      "document_name": "Relationship Manager Operating Manual",
+      "document_type": "advisor_manual",
+      "category": "relationship_management",
+      "product": "All Products",
+      "department": "Wealth Advisory",
+      "owner": "Wealth Advisory"
+    },
+    {
+      "document_id": "WM-ADV-002",
+      "document_name": "Client Discovery and Fact-Finding Manual",
+      "document_type": "advisor_manual",
+      "category": "client_discovery",
+      "product": "All Products",
+      "department": "Wealth Advisory",
+      "owner": "Wealth Advisory"
+    },
+    {
+      "document_id": "WM-ADV-003",
+      "document_name": "Portfolio Review and Client Meeting Manual",
+      "document_type": "advisor_manual",
+      "category": "portfolio_review",
+      "product": "All Products",
+      "department": "Wealth Advisory",
+      "owner": "Wealth Advisory"
+    },
+    {
+      "document_id": "WM-ADV-004",
+      "document_name": "Client Communication and Follow-up Manual",
+      "document_type": "advisor_manual",
+      "category": "client_communication",
+      "product": "All Products",
+      "department": "Wealth Advisory",
+      "owner": "Wealth Advisory"
+    },
+    {
+      "document_id": "WM-ADV-005",
+      "document_name": "Advisor Documentation and Record-Keeping Manual",
+      "document_type": "advisor_manual",
+      "category": "record_keeping",
+      "product": "All Products",
+      "department": "Wealth Advisory",
+      "owner": "Wealth Advisory"
+    },
+    {
+      "document_id": "WM-OPS-001",
+      "document_name": "New Client Onboarding Procedure",
+      "document_type": "operations",
+      "category": "client_onboarding",
+      "product": "All Products",
+      "department": "Client Onboarding",
+      "owner": "Client Onboarding"
+    },
+    {
+      "document_id": "WM-OPS-002",
+      "document_name": "Investment Application Processing Procedure",
+      "document_type": "operations",
+      "category": "application_processing",
+      "product": "All Products",
+      "department": "Product Operations",
+      "owner": "Product Operations"
+    },
+    {
+      "document_id": "WM-OPS-003",
+      "document_name": "Withdrawal Request Processing Procedure",
+      "document_type": "operations",
+      "category": "withdrawal_processing",
+      "product": "All Products",
+      "department": "Product Operations",
+      "owner": "Product Operations"
+    },
+    {
+      "document_id": "WM-OPS-004",
+      "document_name": "Client Complaint and Service Escalation Procedure",
+      "document_type": "operations",
+      "category": "complaints_escalation",
+      "product": "All Products",
+      "department": "Client Service",
+      "owner": "Client Service"
+    }
+  ]
+}

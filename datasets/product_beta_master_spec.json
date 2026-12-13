@@ -1,0 +1,118 @@
+{
+  "company": "Wel Com Wealth Management",
+  "document_id": "WM-PROD-BETA-MASTER-SPEC",
+  "document_name": "Product Beta - Master Specification",
+  "product": {
+    "product_id": "PRODUCT_BETA",
+    "product_name": "Product Beta - Income Plus",
+    "version": "1.0-draft",
+    "status": "draft_for_demo_approval",
+    "product_category": "Fixed-income-oriented investment product",
+    "investment_objective": "Provide an income-oriented investment approach through a fixed-income-oriented portfolio. No specific return target or payment frequency is established in this draft.",
+    "risk_profile": "Moderate",
+    "suggested_investment_horizon": "2 to 4 years",
+    "minimum_subscription_inr": 50000,
+    "maximum_subscription_inr": 2500000,
+    "capital_protection": "Not guaranteed. The product is subject to issuer, credit, interest-rate, liquidity and market-related risks. The exact portfolio composition and risk disclosures must be defined in the approved product terms.",
+    "return_expectation": "No rate, yield, return target or guarantee has been specified. Documents must not invent or imply a guaranteed return.",
+    "liquidity": {
+      "known_feature": "Withdrawals are available through periodic withdrawal windows.",
+      "window_frequency": null,
+      "window_dates_or_schedule": null,
+      "notice_period": null,
+      "minimum_withdrawal_amount_inr": null,
+      "minimum_retained_balance_inr": null,
+      "early_withdrawal_charge": null,
+      "processing_timeline": null,
+      "payment_method": null,
+      "exception_process": null,
+      "authoring_rule": "Do not invent exact withdrawal mechanics. The PDFs may state that withdrawals are subject to periodic windows, but must mark the detailed schedule and conditions as not specified until approved."
+    },
+    "subscription": {
+      "minimum_amount_inr": 50000,
+      "maximum_amount_inr": 2500000,
+      "additional_subscription_minimum_inr": null,
+      "accepted_investor_types": null,
+      "minimum_age": null,
+      "required_documents": null,
+      "authoring_rule": "Only the minimum and maximum subscription amounts are currently established. Do not infer eligibility, age, documentation or additional-subscription rules."
+    },
+    "fees_and_charges": {
+      "management_fee": null,
+      "administration_fee": null,
+      "entry_charge": null,
+      "exit_charge": null,
+      "tax_treatment": null,
+      "external_charges": null,
+      "authoring_rule": "No fee or tax details have been approved. Do not invent fees, taxes or deductions."
+    },
+    "suitability_considerations": [
+      "The Moderate risk label is a product classification, not proof that the product is suitable for a particular client.",
+      "Assess the client's risk tolerance and financial capacity, investment objective, 2-to-4-year horizon, liquidity needs, income, expenses, liabilities and existing investments.",
+      "Consider issuer, credit, interest-rate, liquidity and market-related risks.",
+      "Do not treat an existing ML propensity or product-interest score as a suitability decision.",
+      "Flag missing, stale or conflicting client information for advisor review."
+    ],
+    "known_risks": [
+      "Issuer and credit risk",
+      "Interest-rate risk",
+      "Liquidity risk",
+      "Market-value fluctuation",
+      "Potential loss of invested capital"
+    ],
+    "unapproved_or_undefined_items": [
+      "Exact periodic withdrawal-window frequency and calendar",
+      "Withdrawal notice period",
+      "Minimum withdrawal amount",
+      "Minimum retained balance",
+      "Early withdrawal or exit charges",
+      "Withdrawal processing service level",
+      "Exception and waiver authority",
+      "Investor eligibility criteria",
+      "Required onboarding documents specific to this product",
+      "Additional subscription rules",
+      "Portfolio composition and allocation limits",
+      "Return or yield objective, if any",
+      "Management, administration and other fees",
+      "Tax treatment"
+    ]
+  },
+  "document_set": [
+    {
+      "document_id": "WM-PROD-004",
+      "document_name": "Product Beta - Product Factsheet",
+      "document_type": "product_factsheet",
+      "planned_content": "Product objective, product classification, risk profile, suggested horizon, subscription range, high-level risk summary and periodic-withdrawal feature. Clearly state that detailed withdrawal mechanics and other unapproved terms are subject to the governing terms."
+    },
+    {
+      "document_id": "WM-PROD-005",
+      "document_name": "Product Beta - Terms and Conditions",
+      "document_type": "terms_and_conditions",
+      "planned_content": "Define only approved mechanics. For any unresolved withdrawal schedule, charges, eligibility, fees or processing rules, explicitly identify them as not specified in this draft rather than creating terms."
+    },
+    {
+      "document_id": "WM-PROD-006",
+      "document_name": "Product Beta - Investor Eligibility Guide",
+      "document_type": "investor_eligibility_guide",
+      "planned_content": "Explain the currently known subscription range and suitability considerations. Do not invent age, residency, investor-category or documentation requirements."
+    }
+  ],
+  "wealthmind_ai_controls": {
+    "purpose": "Internal application guidance; not investor-facing product terms.",
+    "rules": [
+      "WealthMind may summarize approved product information and prepare advisor-facing drafts.",
+      "WealthMind must not invent missing product terms, withdrawal windows, charges, fees, eligibility criteria or return figures.",
+      "WealthMind must distinguish confirmed product facts from unspecified or pending information.",
+      "WealthMind must not approve client suitability, execute transactions or send client communications without advisor approval.",
+      "A product-interest or propensity score must not be represented as evidence of suitability."
+    ]
+  },
+  "document_control": {
+    "owner": "Product Management - fictional demo organization",
+    "version": "1.0-draft",
+    "effective_date": null,
+    "review_date": null,
+    "confidentiality": "Internal demo material",
+    "footer_notice": "Fictional demonstration material — not an offer or actual product terms."
+  }
+}

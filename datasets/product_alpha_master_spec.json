@@ -1,0 +1,248 @@
+{
+  "specification_id": "AUR-PROD-ALPHA-SPEC-001",
+  "specification_name": "Product Alpha - Growth Opportunities | Master Product Specification",
+  "version": "1.0-draft",
+  "status": "draft_for_demo_approval",
+  "effective_date": "2026-12-01",
+  "owner": "Product Management",
+  "fictional_demo_notice": "Fictional product specification created solely for the WealthMind demonstration. It is not an actual investment product, offer, regulated scheme or legal requirement.",
+  "product": {
+    "product_id": "AUR-ALPHA",
+    "name": "Product Alpha - Growth Opportunities",
+    "type": "Market-linked investment product",
+    "objective": "Seek long-term capital growth through exposure to a diversified portfolio of market-linked investments.",
+    "risk_category": "Medium-High",
+    "recommended_horizon": "At least 5 years",
+    "capital_protection": false,
+    "returns": "Variable and linked to underlying investment performance; not guaranteed. The investor may receive less than the amount invested.",
+    "intended_client_profile": [
+      "Medium-high risk tolerance and sufficient capacity to bear losses",
+      "Long-term investment objective",
+      "No expected need for invested capital for near-term essential expenses"
+    ],
+    "requires_additional_review": [
+      "Low risk profile",
+      "Essential financial goal within five years",
+      "Insufficient emergency liquidity",
+      "Incomplete or materially outdated client information"
+    ]
+  },
+  "subscription": {
+    "currency": "INR",
+    "minimum_initial_investment": 100000,
+    "maximum_initial_investment": 5000000,
+    "minimum_additional_investment": 25000,
+    "investor_scope": "Resident individuals aged 18 or above, subject to identity verification and completion of application checks.",
+    "application_requirements": [
+      "Completed application form",
+      "Identity and address verification",
+      "Verified bank account in investor's name",
+      "Acknowledgement of product risk and liquidity disclosures",
+      "Completed risk profile and suitability assessment"
+    ],
+    "acceptance_rule": "Application is accepted only after mandatory documents and checks are complete and Product Operations confirms acceptance."
+  },
+  "holding_and_withdrawal": {
+    "minimum_holding_period_days": 90,
+    "before_90_days": "Standard withdrawal is not permitted.",
+    "charge_basis": "Percentage of gross amount requested for withdrawal, before any separately disclosed applicable deductions.",
+    "charge_tiers": [
+      {
+        "period": "After 90 days and up to 12 months",
+        "charge_percent": 1.0
+      },
+      {
+        "period": "More than 12 months and up to 36 months",
+        "charge_percent": 0.5
+      },
+      {
+        "period": "More than 36 months",
+        "charge_percent": 0.0
+      }
+    ],
+    "partial_withdrawal": {
+      "permitted": true,
+      "minimum_amount": 25000,
+      "minimum_remaining_balance": 50000,
+      "if_balance_below_minimum": "Investor must reduce the withdrawal amount or request full closure."
+    },
+    "processing": {
+      "target": "Within 7 business days after verification and acceptance.",
+      "clock_starts": "Only when all required information and documents have been received and the request is marked accepted.",
+      "incomplete_request": "Remains pending; processing target does not begin.",
+      "payment_destination": "Verified bank account recorded for the investor, subject to validation."
+    },
+    "exceptions": {
+      "automatic_waiver": false,
+      "possible_review_scenarios": [
+        "Documented medical emergency",
+        "Involuntary loss of employment",
+        "Other documented exceptional personal circumstances"
+      ],
+      "approval_authority": "Product Operations Manager",
+      "requirements": [
+        "Written investor request",
+        "Supporting documents",
+        "Recorded Product Operations assessment",
+        "Written decision by authorized approver"
+      ],
+      "outcome": "An exception request does not guarantee a charge waiver or removal of a withdrawal restriction."
+    }
+  },
+  "risk_and_suitability": {
+    "risk_factors": [
+      "Market value may fluctuate",
+      "Investor may lose part or all of invested capital",
+      "Product may not suit short-term liquidity needs",
+      "Withdrawal charges may apply",
+      "Recommended horizon is at least five years"
+    ],
+    "required_assessments": [
+      "Risk tolerance and financial capacity to bear losses",
+      "Investment objective, goal priority, amount and target date",
+      "Income, expenses and liabilities",
+      "Emergency savings and near-term liquidity",
+      "Existing investments and concentration"
+    ],
+    "decision_rule": "A product risk label or model-generated propensity score alone does not establish suitability. The advisor must assess complete and current client circumstances.",
+    "reassessment_triggers": [
+      "Employment or income change",
+      "Material change in expenses or liabilities",
+      "New goal or changed goal target date",
+      "Change in risk tolerance or loss-bearing capacity",
+      "Change in liquidity requirements"
+    ]
+  },
+  "fees_and_disclosures": {
+    "specified_charge": "Premature withdrawal charges listed above.",
+    "not_defined_in_this_specification": [
+      "Recurring management or administration fee",
+      "Transaction-level tax treatment",
+      "External intermediary or bank charges"
+    ],
+    "authoring_rule": "Do not invent additional fees, tax rates, tax treatment or guaranteed return figures in the PDFs.",
+    "required_disclosures": [
+      "Returns are market-linked and not guaranteed",
+      "Capital is not protected or guaranteed",
+      "Investor may incur a loss",
+      "Recommended horizon is at least five years",
+      "Withdrawal restrictions and charges apply",
+      "Product may not meet short-term liquidity needs"
+    ]
+  },
+  "operational_controls": {
+    "advisor_must": [
+      "Complete fact-finding and suitability assessment",
+      "Verify client information is current",
+      "Explain risks, holding period and withdrawal charges",
+      "Record recommendation rationale",
+      "Escalate missing, inconsistent or exceptional information"
+    ],
+    "advisor_must_not": [
+      "Describe returns as guaranteed",
+      "Describe capital as protected",
+      "Treat model propensity as suitability evidence",
+      "Promise an exception before written approval",
+      "Submit an application with unresolved mandatory checks"
+    ],
+    "ai_controls": {
+      "advisor_approval_required": true,
+      "ai_may_prepare_drafts_and_summaries": true,
+      "ai_may_approve_suitability": false,
+      "ai_may_execute_transactions": false,
+      "ai_may_send_client_communications_without_approval": false
+    }
+  },
+  "worked_examples": [
+    {
+      "scenario": "Withdrawal after 8 months",
+      "charge_percent": 1.0
+    },
+    {
+      "scenario": "Withdrawal after 24 months",
+      "charge_percent": 0.5
+    },
+    {
+      "scenario": "Withdrawal after 40 months",
+      "charge_percent": 0.0
+    },
+    {
+      "scenario": "Withdrawal after 45 days",
+      "charge_percent": null,
+      "result": "Standard withdrawal not permitted before completion of 90 days; exceptional request follows escalation."
+    }
+  ],
+  "document_mapping": [
+    {
+      "document_id": "WM-PROD-001",
+      "document_name": "Product Alpha - Product Factsheet",
+      "content": [
+        "Overview",
+        "Objective",
+        "Features",
+        "Risk",
+        "Horizon",
+        "Investment range",
+        "Liquidity summary",
+        "Key disclosures"
+      ]
+    },
+    {
+      "document_id": "WM-PROD-002",
+      "document_name": "Product Alpha - Terms and Conditions",
+      "content": [
+        "Subscription",
+        "Holding period",
+        "Withdrawal charges",
+        "Partial withdrawal",
+        "Processing",
+        "Exceptions",
+        "Worked examples"
+      ]
+    },
+    {
+      "document_id": "WM-PROD-003",
+      "document_name": "Product Alpha - Investor Eligibility Guide",
+      "content": [
+        "Investor scope",
+        "Application requirements",
+        "Risk requirements",
+        "Suitability checks",
+        "Additional review cases"
+      ]
+    }
+  ],
+  "cross_document_dependencies": [
+    {
+      "topic": "Early withdrawal exception",
+      "documents": [
+        "WM-PROD-002",
+        "WM-POL-009",
+        "WM-POL-010",
+        "WM-OPS-003"
+      ]
+    },
+    {
+      "topic": "Product suitability",
+      "documents": [
+        "WM-PROD-001",
+        "WM-PROD-003",
+        "WM-POL-001",
+        "WM-POL-002",
+        "WM-POL-003",
+        "WM-POL-004",
+        "WM-POL-005"
+      ]
+    },
+    {
+      "topic": "Application acceptance",
+      "documents": [
+        "WM-PROD-003",
+        "WM-POL-007",
+        "WM-POL-008",
+        "WM-OPS-001",
+        "WM-OPS-002"
+      ]
+    }
+  ]
+}
