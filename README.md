@@ -1,7 +1,7 @@
 # WealthMind 
 ## Local Advisory Decision Support & Suitability RAG
 
-**WealthMind** is an offline-first, privacy-preserving AI advisory assistant built for wealth management teams (**Wel Com Wealth Management**). Running entirely on consumer edge hardware via **Ollama**, it enables relationship managers to verify client eligibility, suitability, liquidity rules, and compliance escalation triggers against institutional policy manuals—without sending sensitive client data to external cloud APIs.
+**WealthMind** is an offline-first, privacy-preserving AI advisory assistant built for wealth management teams (**Wel Com Wealth Management**). Running entirely on consumer edge hardware via **Ollama**, it enables relationship managers to verify client eligibility, suitability, liquidity rules, and compliance escalation triggers against institutional policy manuals without sending sensitive client data to external cloud APIs.
 
 ---
 
@@ -16,10 +16,10 @@ Wealth management advisors must cross-check every client recommendation against 
 
 ## High level note
 
-* **Hybrid Retrieval with Reciprocal Rank Fusion (RRF):** Combines dense semantic search (**ChromaDB**) with exact keyword/code matching (**Okapi BM25**) over 28 structured institutional PDFs (`WM-ADV-*`, `WM-OPS-*`, `WM-POL-*`, `WM-PROD-*`), ensuring exact policy IDs and numeric thresholds are retrieved alongside conceptual matches.
+* **Hybrid Retrieval with Reciprocal Rank Fusion (RRF):** Combines dense semantic search (**ChromaDB**) with exact keyword/code matching (**Okapi BM25**) over 28 structured institutional documents, ensuring exact policy IDs and numeric thresholds are retrieved alongside conceptual matches.
 * **Multi-Turn Context Continuity:** Uses history-aware query rewriting (`contextualize_query`) and `previous_doc_ids` carry-forward so follow-up questions retain active product and policy context across turns.
-* **4 GB VRAM Optimization:** Powered by 4-bit quantized **`qwen3:4b-instruct-2507-q4_K_M`** (~2.5 GB weights) with tuned context budget (`NUM_CTX = 4608`) and real-time Server-Sent Events (SSE) token streaming.
-* **In-Memory Client Dossier Cross-Checking:** Advisors attach a client PDF directly in the chat bar (`/api/v1/client-context/extract`). Text is extracted in-memory via `pypdf` (capped at `3,800` chars) and cross-checked against retrieved firm policies—never written to the shared vector store.
+* **4 GB VRAM Optimization:** Powered by 4-bit quantized **`qwen3:4b-instruct-2507-q4_K_M`** (~2.5 GB weights) with tuned context budget and real-time Server-Sent Events (SSE) token streaming.
+* **In-Memory Client Dossier Cross-Checking:** Advisors attach a client PDF directly in the chat bar. Text is extracted in-memory via `pypdf` and cross-checked against retrieved firm policies—never written to the shared vector store.
 
 ---
 
