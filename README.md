@@ -9,7 +9,7 @@
 
 Wealth management advisors must cross-check every client recommendation against dozens of interconnected internal documents: product factsheets, investor eligibility guides, risk-profiling policies, liquidity/emergency reserve rules, KYC verification standards, and exception/escalation procedures.
 
-1. **Compliance & Suitability Risk:** Manual cross-checking across 25+ policy and product documents is slow and error-prone—missing a single horizon mismatch, incomplete KYC status, or unanswered risk-questionnaire item can result in a compliance breach.
+1. **Compliance & Suitability Risk:** Manual cross-checking across 25+ policy and product documents (Fictional) is slow and error-prone missing a single horizon mismatch, incomplete KYC status, or unanswered risk-questionnaire item can result in a compliance breach.
 2. **Data Privacy & PII Constraints:** Client financial profiles cannot be uploaded to third-party cloud LLM APIs or permanently indexed into shared vector databases where client records could bleed across sessions.
 
 ---
@@ -19,7 +19,7 @@ Wealth management advisors must cross-check every client recommendation against 
 * **Hybrid Retrieval with Reciprocal Rank Fusion (RRF):** Combines dense semantic search (**ChromaDB**) with exact keyword/code matching (**Okapi BM25**) over 28 structured institutional documents, ensuring exact policy IDs and numeric thresholds are retrieved alongside conceptual matches.
 * **Multi-Turn Context Continuity:** Uses history-aware query rewriting (`contextualize_query`) and `previous_doc_ids` carry-forward so follow-up questions retain active product and policy context across turns.
 * **4 GB VRAM Optimization:** Powered by 4-bit quantized **`qwen3:4b-instruct-2507-q4_K_M`** (~2.5 GB weights) with tuned context budget and real-time Server-Sent Events (SSE) token streaming.
-* **In-Memory Client Dossier Cross-Checking:** Advisors attach a client PDF directly in the chat bar. Text is extracted in-memory via `pypdf` and cross-checked against retrieved firm policies—never written to the shared vector store.
+* **In-Memory Client Dossier Cross-Checking:** Advisors attach a client PDF directly in the chat bar. Text is extracted in-memory via `pypdf` and cross-checked against retrieved firm policies never written to the shared vector store.
 
 ---
 
