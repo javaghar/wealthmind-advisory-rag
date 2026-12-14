@@ -37,7 +37,9 @@ WealthMind evolved through four benchmarked pipeline iterations evaluated via an
 > **Note:** Detailed benchmark prediction and judge reports (`v1`–`v4`) are reproducible locally via `evaluation/run_generation.py` and `evaluation/run_judge.py` using `evaluation/test_cases.json` and `evaluation/test_cases_2.json`.
 
 ---
-NOTE: The data used here are synthetic data and it is pure fictional one and not any specific companies data.
+
+## Disclaimer
+The datasets in this repository have been artificially generated for demonstration purposes. They do not contain confidential, proprietary or personal information belonging to any organisation or individual.
 
   
   ## Repository Structure
