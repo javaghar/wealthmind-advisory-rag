@@ -1,7 +1,7 @@
 # WealthMind 
 ## Local Advisory Decision Support & Suitability RAG
 
-**WealthMind** is an offline-first, privacy-preserving AI advisory assistant built for wealth management teams (**Wel Com Wealth Management**). Running entirely on consumer edge hardware via **Ollama**, it enables relationship managers to verify client eligibility, suitability, liquidity rules, and compliance escalation triggers against institutional policy manuals without sending sensitive client data to external cloud APIs.
+**WealthMind** is an offline-first, privacy-preserving AI advisory assistant built for wealth management teams. Running entirely on consumer edge hardware via **Ollama**, it enables relationship managers to verify client eligibility, suitability, liquidity rules, and compliance escalation triggers against institutional policy manuals without sending sensitive client data to external cloud APIs.
 
 ---
 
@@ -37,7 +37,7 @@ WealthMind evolved through four benchmarked pipeline iterations evaluated via an
 > **Note:** Detailed benchmark prediction and judge reports (`v1`–`v4`) are reproducible locally via `evaluation/run_generation.py` and `evaluation/run_judge.py` using `evaluation/test_cases.json` and `evaluation/test_cases_2.json`.
 
 ---
-
+NOTE: The data used here are synthetic data and it is pure fictional one and not any specific companies data.
 
   
   ## Repository Structure
@@ -71,7 +71,5 @@ WealthMind evolved through four benchmarked pipeline iterations evaluated via an
 ├── knowledge_base/                # 28 institutional PDFs (advisor manuals, ops, policies, products)
 ├── Modelfile                      # Custom Ollama model configuration
 └── requirements.txt               # Python dependencies
-
-
 
 
